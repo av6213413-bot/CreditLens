@@ -12,7 +12,7 @@ router.get('/', authMiddleware, (req, res) => {
         const result = calculateCreditScore(transactions)
 
         // Update user's score
-        updateUser(req.user.phone, { creditScore: result.score })
+        updateUser(req.user.phone, { trustScore: result.score })
 
         res.json({
             success: true,
@@ -32,7 +32,7 @@ router.get('/', authMiddleware, (req, res) => {
 router.get('/history', authMiddleware, (req, res) => {
     try {
         const user = getUser(req.user.phone)
-        const currentScore = user?.creditScore || 500
+        const currentScore = user?.trustScore || 500
 
         // Generate mock history
         const history = []
