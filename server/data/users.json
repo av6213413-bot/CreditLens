@@ -1,0 +1,54 @@
+{
+  "9555357915": {
+    "id": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad",
+    "phone": "9555357915",
+    "name": "2",
+    "email": "",
+    "password": "$2a$10$TG5a2zBkALv2Ly9o/GLRk.Q3j.qKFuWR1R1cOwP2GvxfWkIFz/QOm",
+    "creditScore": 759,
+    "createdAt": "2025-12-10T16:13:05.007Z",
+    "kycStatus": "pending",
+    "settings": {
+      "notifications": {
+        "email": true,
+        "push": true,
+        "sms": true,
+        "marketing": true
+      },
+      "security": {
+        "twoFactor": true,
+        "biometric": true
+      },
+      "preferences": {
+        "language": "hi",
+        "theme": "dark"
+      }
+    }
+  },
+  "9555359715": {
+    "id": "4153d992-fd0f-4f9a-ba60-f5efa43e03e2",
+    "phone": "9555359715",
+    "name": "raj",
+    "email": "aroradaksh932@gmail.com",
+    "password": "$2a$08$ipZFEeJw.oRG1bHG8z6bhOaebFpweFQB.b59n4JIrmwyj6O9eVHVq",
+    "creditScore": 500,
+    "createdAt": "2026-03-03T09:35:38.689Z",
+    "kycStatus": "pending",
+    "settings": {
+      "notifications": {
+        "email": true,
+        "push": true,
+        "sms": false,
+        "marketing": false
+      },
+      "security": {
+        "twoFactor": false,
+        "biometric": false
+      },
+      "preferences": {
+        "language": "en",
+        "theme": "light"
+      }
+    }
+  }
+}

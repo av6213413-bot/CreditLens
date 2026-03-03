@@ -1,0 +1,38 @@
+[
+  {
+    "id": "09b9f559-b6b1-4e75-bc36-ab6cb5c1f510",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad",
+    "offerId": "premium",
+    "amount": 500000,
+    "tenure": "24 months",
+    "interest": 10,
+    "purpose": "Personal",
+    "status": "pending",
+    "appliedAt": "2025-12-10T18:11:02.818Z",
+    "emi": 45833
+  },
+  {
+    "id": "8b5f7563-bba1-4f8e-9327-200005949a8b",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad",
+    "offerId": "premium",
+    "amount": 500000,
+    "tenure": "24 months",
+    "interest": 10,
+    "purpose": "Personal",
+    "status": "pending",
+    "appliedAt": "2025-12-10T18:19:53.051Z",
+    "emi": 45833
+  },
+  {
+    "id": "ae2b8325-c6ed-49cd-9926-47767ad209ca",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad",
+    "offerId": "flexi",
+    "amount": 200000,
+    "tenure": "12 months",
+    "interest": 10,
+    "purpose": "Personal",
+    "status": "pending",
+    "appliedAt": "2025-12-10T18:26:30.799Z",
+    "emi": 18333
+  }
+]

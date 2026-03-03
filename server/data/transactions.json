@@ -1,0 +1,929 @@
+[
+  {
+    "date": "2025-12-09",
+    "description": "Zomato Earnings",
+    "amount": 17406,
+    "type": "credit",
+    "category": "Income",
+    "id": "c54509ab-54a1-405a-a212-150677ac41ad",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-12-15",
+    "description": "Delivery Bonus",
+    "amount": 17065,
+    "type": "credit",
+    "category": "Income",
+    "id": "4dbbfaee-a4b1-48dc-8520-242eb7005312",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-12-09",
+    "description": "Uber Ride Payout",
+    "amount": 15264,
+    "type": "credit",
+    "category": "Income",
+    "id": "726e7890-6a90-400b-894d-c931012502f1",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-12-13",
+    "description": "Grocery Store",
+    "amount": 818,
+    "type": "debit",
+    "category": "Food",
+    "id": "41fd7a36-de04-445f-aced-709e778a2ee0",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-12-25",
+    "description": "Petrol - HP",
+    "amount": 651,
+    "type": "debit",
+    "category": "Transport",
+    "id": "c532bf34-37ce-4676-8be3-f525766e3c1f",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-12-07",
+    "description": "Electricity Bill",
+    "amount": 1182,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "24d0fc05-6311-4e81-bad5-1b04bd3eeb39",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-12-26",
+    "description": "Rent Payment",
+    "amount": 14176,
+    "type": "debit",
+    "category": "Rent",
+    "id": "e42115ee-2b5e-4d77-8eb3-d47404f00e3b",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-12-09",
+    "description": "Amazon Purchase",
+    "amount": 2042,
+    "type": "debit",
+    "category": "Shopping",
+    "id": "2913aef0-ad18-478e-9640-acaef680ca66",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-12-18",
+    "description": "Grocery Store",
+    "amount": 1662,
+    "type": "debit",
+    "category": "Food",
+    "id": "e6904923-aa43-4bb0-88ce-2380f8c9fd3c",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-12-02",
+    "description": "Electricity Bill",
+    "amount": 1617,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "228ef4e5-0b0f-4174-bc3b-e0d517bbfa8c",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-12-05",
+    "description": "Petrol - HP",
+    "amount": 767,
+    "type": "debit",
+    "category": "Transport",
+    "id": "a4193d3b-3f00-44b4-a7cb-64054058c9aa",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-12-04",
+    "description": "Mobile Recharge",
+    "amount": 257,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "aa77a368-4912-499f-a261-28a8975c55be",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-12-16",
+    "description": "Electricity Bill",
+    "amount": 1100,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "23f6b516-6b51-42ae-aaa6-d5df349ab8d4",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-12-27",
+    "description": "Grocery Store",
+    "amount": 1864,
+    "type": "debit",
+    "category": "Food",
+    "id": "b184791b-a0a4-4011-81a7-06da4562a169",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-12-06",
+    "description": "Electricity Bill",
+    "amount": 1172,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "8c16ceeb-9887-4fbc-a3db-0f7263ec62cc",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-12-17",
+    "description": "Grocery Store",
+    "amount": 1879,
+    "type": "debit",
+    "category": "Food",
+    "id": "01e72b8f-6c71-4eab-b658-39fd474d196d",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-12-26",
+    "description": "Mobile Recharge",
+    "amount": 530,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "20e48f08-5d86-4c49-8f9e-077bf2e69387",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-11-10",
+    "description": "Zomato Earnings",
+    "amount": 12371,
+    "type": "credit",
+    "category": "Income",
+    "id": "2c6b64fa-452d-4c28-b7d4-47b1963b69c1",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-11-27",
+    "description": "Uber Ride Payout",
+    "amount": 16590,
+    "type": "credit",
+    "category": "Income",
+    "id": "323fc60e-a6fb-4a38-b9b9-d78c6fc1089d",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-11-04",
+    "description": "Grocery Store",
+    "amount": 1799,
+    "type": "debit",
+    "category": "Food",
+    "id": "31edba50-4dd5-41ef-8d49-c393f7454d6e",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-11-13",
+    "description": "Swiggy Food Order",
+    "amount": 499,
+    "type": "debit",
+    "category": "Food",
+    "id": "2d82c2ba-e5fe-4d4f-9245-2d58908a2440",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-11-11",
+    "description": "Grocery Store",
+    "amount": 1053,
+    "type": "debit",
+    "category": "Food",
+    "id": "9efbca1c-32ad-4501-b394-67c8c7e6d628",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-11-16",
+    "description": "Electricity Bill",
+    "amount": 1272,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "a266faae-3cf9-44e6-ae65-9f38956f7b9a",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-11-05",
+    "description": "Electricity Bill",
+    "amount": 1525,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "0b88e992-cc29-47d1-9251-ad09ac14f7ff",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-11-14",
+    "description": "Amazon Purchase",
+    "amount": 2971,
+    "type": "debit",
+    "category": "Shopping",
+    "id": "b2078e82-15d3-4e80-9723-cfebd1822b29",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-11-04",
+    "description": "Rent Payment",
+    "amount": 13205,
+    "type": "debit",
+    "category": "Rent",
+    "id": "fb6b5160-d3d3-44d1-b768-a7a43d8a048f",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-11-06",
+    "description": "Electricity Bill",
+    "amount": 1066,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "5c1cee60-c1f8-4b14-9e1d-9475a71f382f",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-11-14",
+    "description": "Electricity Bill",
+    "amount": 883,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "50601280-0870-4c4d-a12f-92de4052fbe4",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-11-06",
+    "description": "Grocery Store",
+    "amount": 963,
+    "type": "debit",
+    "category": "Food",
+    "id": "ec0441d7-2e3b-47ee-97c6-7d7933c1603f",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-11-27",
+    "description": "Swiggy Food Order",
+    "amount": 376,
+    "type": "debit",
+    "category": "Food",
+    "id": "265c05a1-e883-4080-8ca8-38bf3d37223f",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-11-17",
+    "description": "Amazon Purchase",
+    "amount": 1831,
+    "type": "debit",
+    "category": "Shopping",
+    "id": "7cf042e5-910d-4ec9-9c5e-22a9fc131301",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-25",
+    "description": "Delivery Bonus",
+    "amount": 9028,
+    "type": "credit",
+    "category": "Income",
+    "id": "ef333da5-620c-4ead-afdc-9717f1bedaec",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-18",
+    "description": "Swiggy Delivery Payment",
+    "amount": 9357,
+    "type": "credit",
+    "category": "Income",
+    "id": "08c00119-0125-4667-98f1-f24ff4f9fc58",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-09",
+    "description": "Zomato Earnings",
+    "amount": 13336,
+    "type": "credit",
+    "category": "Income",
+    "id": "c0571e73-f036-4b55-bbbd-230941f88de6",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-01",
+    "description": "Mobile Recharge",
+    "amount": 208,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "24712d76-adfc-4b49-b003-2c37162bf0db",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-05",
+    "description": "Rent Payment",
+    "amount": 11787,
+    "type": "debit",
+    "category": "Rent",
+    "id": "d2b4581b-436e-4f37-b606-c14d8a0318a2",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-27",
+    "description": "Electricity Bill",
+    "amount": 1203,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "6709d708-c60f-4b68-89c7-5684c5088fcf",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-19",
+    "description": "Mobile Recharge",
+    "amount": 366,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "b572d48d-9f46-458e-98fb-aa71c0b0cd42",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-18",
+    "description": "Grocery Store",
+    "amount": 896,
+    "type": "debit",
+    "category": "Food",
+    "id": "4b206521-8677-40ce-83b8-70823f0d3b1a",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-08",
+    "description": "Electricity Bill",
+    "amount": 960,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "d05b42ce-99b8-424a-a503-543c20b0102f",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-08",
+    "description": "Swiggy Food Order",
+    "amount": 178,
+    "type": "debit",
+    "category": "Food",
+    "id": "0b489018-a3b0-4263-ad56-645563aa8fe6",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-23",
+    "description": "Rent Payment",
+    "amount": 10611,
+    "type": "debit",
+    "category": "Rent",
+    "id": "564bc872-1197-489f-8a0d-0e8bee3f683a",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-06",
+    "description": "Mobile Recharge",
+    "amount": 469,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "18aca136-b047-4c4b-b035-befd84d3e32b",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-20",
+    "description": "Electricity Bill",
+    "amount": 1063,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "9a2f67ff-6d6c-44d4-90f4-5f959b573649",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-05",
+    "description": "Grocery Store",
+    "amount": 1589,
+    "type": "debit",
+    "category": "Food",
+    "id": "6a848342-2c9d-4bcc-af1d-b21ac50178ff",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-06",
+    "description": "Grocery Store",
+    "amount": 705,
+    "type": "debit",
+    "category": "Food",
+    "id": "424a98a2-ffa2-42f2-9e24-38d2f63e2fee",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-26",
+    "description": "Electricity Bill",
+    "amount": 958,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "77a87859-db6d-4aed-bc1a-dd90b62271a3",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-27",
+    "description": "Mobile Recharge",
+    "amount": 488,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "905c1260-022a-4997-aa07-fbae9e63798e",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-19",
+    "description": "Amazon Purchase",
+    "amount": 2077,
+    "type": "debit",
+    "category": "Shopping",
+    "id": "ad1c31e4-d267-4843-8702-659ffd7f3fe2",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-25",
+    "description": "Grocery Store",
+    "amount": 1817,
+    "type": "debit",
+    "category": "Food",
+    "id": "26354ccc-71c3-40e4-a33b-0f45aaa5b1c7",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-19",
+    "description": "Petrol - HP",
+    "amount": 603,
+    "type": "debit",
+    "category": "Transport",
+    "id": "9c17d8db-4080-440a-9a8f-ec04d91c6faa",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-10-27",
+    "description": "Grocery Store",
+    "amount": 1464,
+    "type": "debit",
+    "category": "Food",
+    "id": "fe6553be-0f23-4015-accd-9e29c0dba21e",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-07",
+    "description": "Zomato Earnings",
+    "amount": 17194,
+    "type": "credit",
+    "category": "Income",
+    "id": "0334a3bc-db2d-4114-ad23-cfa916d09ccf",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-06",
+    "description": "Zomato Earnings",
+    "amount": 17369,
+    "type": "credit",
+    "category": "Income",
+    "id": "738d0ab6-a331-42cc-8d6f-2ccd1eda1f68",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-17",
+    "description": "Petrol - HP",
+    "amount": 727,
+    "type": "debit",
+    "category": "Transport",
+    "id": "e4b757fb-05eb-48bb-b180-e5a06d763975",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-08",
+    "description": "Petrol - HP",
+    "amount": 603,
+    "type": "debit",
+    "category": "Transport",
+    "id": "2ec389f8-1201-4404-a960-c2f2ac988b02",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-28",
+    "description": "Petrol - HP",
+    "amount": 451,
+    "type": "debit",
+    "category": "Transport",
+    "id": "dc053b5a-68f2-4192-82d1-fc585dbd803d",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-11",
+    "description": "Electricity Bill",
+    "amount": 1713,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "87dbec1f-7cad-4fbf-8d59-d820ff49d415",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-15",
+    "description": "Electricity Bill",
+    "amount": 1003,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "172ba42b-8172-4d6c-bdcb-7ade3da85728",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-21",
+    "description": "Petrol - HP",
+    "amount": 246,
+    "type": "debit",
+    "category": "Transport",
+    "id": "ee629471-f0e6-42cc-9a13-9310032bba39",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-10",
+    "description": "Rent Payment",
+    "amount": 14913,
+    "type": "debit",
+    "category": "Rent",
+    "id": "a8a33ab4-e3b1-4c71-a06d-5d8d9823380a",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-17",
+    "description": "Amazon Purchase",
+    "amount": 2875,
+    "type": "debit",
+    "category": "Shopping",
+    "id": "73eac5dd-a211-4519-9b83-e516bdcf876f",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-06",
+    "description": "Electricity Bill",
+    "amount": 1100,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "a98f9621-0db5-4f25-bbc7-7e00de57653a",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-27",
+    "description": "Electricity Bill",
+    "amount": 905,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "cca322d3-2769-45fd-8e3c-77c53390d03d",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-26",
+    "description": "Electricity Bill",
+    "amount": 832,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "76f917cf-9653-425e-82a7-80d82f78dce6",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-12",
+    "description": "Swiggy Food Order",
+    "amount": 288,
+    "type": "debit",
+    "category": "Food",
+    "id": "953a56da-7bd7-453f-84f9-e7ac04c4d283",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-27",
+    "description": "Rent Payment",
+    "amount": 10647,
+    "type": "debit",
+    "category": "Rent",
+    "id": "6cb61799-6ff8-4cfd-ac99-09f0d0f93641",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-16",
+    "description": "Petrol - HP",
+    "amount": 239,
+    "type": "debit",
+    "category": "Transport",
+    "id": "50fc13a5-a10e-455a-9f8c-21a1fb0110e6",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-11",
+    "description": "Mobile Recharge",
+    "amount": 505,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "f3ab25fa-1ec9-4dac-939e-b16a24345c43",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-13",
+    "description": "Petrol - HP",
+    "amount": 664,
+    "type": "debit",
+    "category": "Transport",
+    "id": "bce03ec7-bd11-45e8-a712-26fefaf88d70",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-01",
+    "description": "Electricity Bill",
+    "amount": 855,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "c31f8074-fbc8-4da0-8095-3a87aae7cdcd",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-03",
+    "description": "Petrol - HP",
+    "amount": 211,
+    "type": "debit",
+    "category": "Transport",
+    "id": "fbc90464-5179-44de-af4c-bba0ab0aca6c",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-03",
+    "description": "Grocery Store",
+    "amount": 1123,
+    "type": "debit",
+    "category": "Food",
+    "id": "5270f444-509e-4204-8256-4e42cd6d50cf",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-09-09",
+    "description": "Electricity Bill",
+    "amount": 1833,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "a61fd374-176b-4b0d-a6a7-c4ec317447de",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-08-28",
+    "description": "Delivery Bonus",
+    "amount": 11475,
+    "type": "credit",
+    "category": "Income",
+    "id": "5a778bc5-63ca-4e29-93a5-8b7c7ee55bd8",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-08-24",
+    "description": "Delivery Bonus",
+    "amount": 19717,
+    "type": "credit",
+    "category": "Income",
+    "id": "977f2c39-7363-42d1-b8d3-f7247d622e55",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-08-26",
+    "description": "Swiggy Delivery Payment",
+    "amount": 17109,
+    "type": "credit",
+    "category": "Income",
+    "id": "ba97daab-e44f-443f-b3ff-18ab0a1bbc80",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-08-01",
+    "description": "Zomato Earnings",
+    "amount": 19219,
+    "type": "credit",
+    "category": "Income",
+    "id": "f7503b49-d7a2-4b1e-8917-6586b423ef3f",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-08-13",
+    "description": "Grocery Store",
+    "amount": 577,
+    "type": "debit",
+    "category": "Food",
+    "id": "21e8aa0c-d004-480b-9000-504f25b3201a",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-08-17",
+    "description": "Electricity Bill",
+    "amount": 955,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "6f9f53b5-6727-4a51-ba99-2ee22eec5e7b",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-08-25",
+    "description": "Mobile Recharge",
+    "amount": 311,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "1d91e343-eb2b-4282-88b3-cb75948e641a",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-08-18",
+    "description": "Petrol - HP",
+    "amount": 666,
+    "type": "debit",
+    "category": "Transport",
+    "id": "fdf61ccf-a363-4e76-8d8b-8b6c65d26f97",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-08-08",
+    "description": "Electricity Bill",
+    "amount": 1087,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "678e3181-7ee0-4d3e-8629-a84c5785230b",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-08-16",
+    "description": "Electricity Bill",
+    "amount": 1672,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "e0e96c37-4aef-4f9a-a349-a4d0713cc172",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-08-28",
+    "description": "Grocery Store",
+    "amount": 853,
+    "type": "debit",
+    "category": "Food",
+    "id": "34d780a3-39f0-4d21-8891-405025d78b62",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-08-04",
+    "description": "Rent Payment",
+    "amount": 14950,
+    "type": "debit",
+    "category": "Rent",
+    "id": "1069f37d-10b5-49e3-99fc-43c4d12fec76",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-08-12",
+    "description": "Petrol - HP",
+    "amount": 661,
+    "type": "debit",
+    "category": "Transport",
+    "id": "a62bac9f-ae9f-4251-980d-858869cde075",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-08-14",
+    "description": "Mobile Recharge",
+    "amount": 306,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "9d082444-5a25-43ff-a586-fd8fa600f1b5",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-07-20",
+    "description": "Delivery Bonus",
+    "amount": 9257,
+    "type": "credit",
+    "category": "Income",
+    "id": "5a31a8ad-21b2-44d6-99bf-21bad0994a90",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-07-16",
+    "description": "Zomato Earnings",
+    "amount": 12278,
+    "type": "credit",
+    "category": "Income",
+    "id": "7a32fcf8-54cf-4c01-b525-288b8023fb0e",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-07-12",
+    "description": "Swiggy Food Order",
+    "amount": 477,
+    "type": "debit",
+    "category": "Food",
+    "id": "0c67e61a-e6b7-4896-a348-56ef9ff531db",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-07-13",
+    "description": "Grocery Store",
+    "amount": 1561,
+    "type": "debit",
+    "category": "Food",
+    "id": "290790cd-e8a0-465a-82c7-91072d23702f",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-07-24",
+    "description": "Electricity Bill",
+    "amount": 1487,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "7b7798f8-1798-40d8-9be0-f297dbdce4da",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-07-09",
+    "description": "Amazon Purchase",
+    "amount": 2380,
+    "type": "debit",
+    "category": "Shopping",
+    "id": "b2927519-ad39-425e-b572-e77626e6955f",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-07-17",
+    "description": "Swiggy Food Order",
+    "amount": 271,
+    "type": "debit",
+    "category": "Food",
+    "id": "654b9503-0d05-420b-a9e1-8aa00f685f35",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-07-28",
+    "description": "Mobile Recharge",
+    "amount": 559,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "1ecd137e-7567-450b-a5f3-634873ee5672",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-07-13",
+    "description": "Amazon Purchase",
+    "amount": 1906,
+    "type": "debit",
+    "category": "Shopping",
+    "id": "4fe5c3d7-f416-4f87-9f98-55fad32340a7",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-07-05",
+    "description": "Electricity Bill",
+    "amount": 999,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "ae102823-0a07-4c2d-9185-e8919693efba",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-07-23",
+    "description": "Electricity Bill",
+    "amount": 1717,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "2f288b8e-2653-40cc-aea2-28bb7b8e533b",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-07-22",
+    "description": "Rent Payment",
+    "amount": 14411,
+    "type": "debit",
+    "category": "Rent",
+    "id": "280b2330-fc0e-4378-b4f1-92b48d40aa94",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-07-12",
+    "description": "Petrol - HP",
+    "amount": 433,
+    "type": "debit",
+    "category": "Transport",
+    "id": "bd52f604-90e9-41af-b1a8-6e4353b542db",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-07-01",
+    "description": "Electricity Bill",
+    "amount": 1501,
+    "type": "debit",
+    "category": "Utilities",
+    "id": "3e3bb8c2-8cc4-43f2-a593-5ff896246607",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  },
+  {
+    "date": "2025-07-12",
+    "description": "Swiggy Food Order",
+    "amount": 461,
+    "type": "debit",
+    "category": "Food",
+    "id": "04e860de-8a23-4871-a0f9-d288b2b4c2ce",
+    "userId": "81acede9-7bb5-4465-9ef1-6ba15c7ef6ad"
+  }
+]
